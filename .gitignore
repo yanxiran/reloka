@@ -1,0 +1,42 @@
+
+# Environment configuration
+.env
+.env.*
+!.env.example
+
+# Dependencies
+/vendor/
+
+# Writable files
+/writable/cache/*
+/writable/logs/*
+/writable/session/*
+/writable/debugbar/*
+/writable/uploads/*
+
+# Keep writable directories
+!/writable/cache/.gitkeep
+!/writable/logs/.gitkeep
+!/writable/session/.gitkeep
+
+# Database files and backups
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+*.old
+
+# Archive files
+*.zip
+*.rar
+*.7z
+
+# IDE and editor
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini

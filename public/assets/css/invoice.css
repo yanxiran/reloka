@@ -1,0 +1,279 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=EB+Garamond:wght@400;500;600;700&display=swap');
+
+/* =====================================
+   RELOKA - INVOICE
+===================================== */
+
+.inv-body {
+    margin: 0;
+    padding: 50px 20px;
+    background: #f5f6f3;
+    color: #293d33;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.inv-body * {
+    box-sizing: border-box;
+}
+
+.inv {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 55px 60px;
+    background: #fff;
+    border: 1px solid #e9ede8;
+    border-radius: 8px;
+    box-shadow: 0 8px 35px rgba(30, 58, 47, .06);
+}
+
+/* HEADER */
+
+.inv-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 30px;
+    border-bottom: 2px solid #1e3a2f;
+}
+
+.inv-top .logo {
+    color: #1e3a2f;
+    font-family: 'EB Garamond', serif;
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    letter-spacing: -2px;
+}
+
+.inv-r {
+    color: #293d33;
+    font-size: 12px;
+    line-height: 1.9;
+    text-align: right;
+}
+
+.inv-r b {
+    color: #1e3a2f;
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+.inv-body .muted {
+    color: #879189;
+}
+
+/* ADDRESS AND PAYMENT */
+
+.inv-two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 32px 0;
+}
+
+.inv-two small {
+    display: block;
+    margin-bottom: 10px;
+    color: #829087;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.inv-two p {
+    margin: 0;
+    color: #59675e;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.inv-two p b {
+    color: #1e3a2f;
+    font-size: 14px;
+}
+
+/* PRODUCT TABLE */
+
+.inv-t {
+    width: 100%;
+    margin: 5px 0 25px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.inv-t thead {
+    background: #1e3a2f;
+    color: #fff;
+}
+
+.inv-t th {
+    padding: 13px 14px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .7px;
+    text-transform: uppercase;
+}
+
+.inv-t td {
+    padding: 16px 14px;
+    border-bottom: 1px solid #e9ede8;
+    color: #59675e;
+    font-size: 12px;
+}
+
+.inv-t tbody tr:last-child td {
+    border-bottom: 1px solid #dce4dd;
+}
+
+.inv-t .r {
+    text-align: right;
+    white-space: nowrap;
+}
+
+/* PAYMENT SUMMARY */
+
+.inv-sum {
+    width: 100%;
+    max-width: 330px;
+    margin-left: auto;
+}
+
+.inv-sum > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 7px 0;
+    color: #78847b;
+    font-size: 12px;
+}
+
+.inv-sum .tot {
+    margin-top: 10px;
+    padding: 15px 0;
+    border-top: 1px solid #dce4dd;
+    color: #1e3a2f;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.inv-sum .tot span:last-child {
+    font-size: 19px;
+}
+
+/* FOOTER */
+
+.inv-note {
+    margin: 35px 0 20px;
+    padding-top: 20px;
+    border-top: 1px solid #edf0ec;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* PRINT BUTTON */
+
+.inv-print {
+    display: flex;
+    min-height: 46px;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto 0;
+    padding: 12px 28px;
+    border: 0;
+    border-radius: 6px;
+    color: #fff;
+    background: #1e3a2f;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.inv-print:hover {
+    background: #315642;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .inv-body {
+        padding: 15px 10px;
+    }
+
+    .inv {
+        padding: 28px 18px;
+    }
+
+    .inv-top {
+        padding-bottom: 22px;
+    }
+
+    .inv-top .logo {
+        font-size: 38px;
+    }
+
+    .inv-r {
+        font-size: 10px;
+    }
+
+    .inv-r b {
+        font-size: 14px;
+    }
+
+    .inv-two {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 24px 0;
+    }
+
+    .inv-t th,
+    .inv-t td {
+        padding: 10px 7px;
+        font-size: 10px;
+    }
+
+    .inv-sum {
+        max-width: 100%;
+    }
+
+    .inv-sum .tot span:last-child {
+        font-size: 17px;
+    }
+}
+
+/* PRINT / SAVE PDF */
+
+@media print {
+    @page {
+        size: A4;
+        margin: 15mm;
+    }
+
+    .inv-body {
+        padding: 0;
+        background: #fff;
+    }
+
+    .inv {
+        max-width: none;
+        padding: 15px 10px;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .inv-print {
+        display: none !important;
+    }
+
+    .inv-t thead {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}

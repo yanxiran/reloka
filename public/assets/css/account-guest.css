@@ -1,0 +1,816 @@
+:root {
+    --guest-green: #193d31;
+    --guest-green-dark: #143329;
+    --guest-green-light: #31594a;
+    --guest-gold: #e9bd70;
+    --guest-gold-light: #f5d99e;
+    --guest-bg: #f7f9f7;
+    --guest-text: #293b33;
+    --guest-muted: #89938d;
+    --guest-border: #e5eae6;
+    --guest-white: #ffffff;
+}
+
+/* GENERAL */
+
+.ac-body {
+    margin: 0;
+    background: var(--guest-bg);
+    color: var(--guest-text);
+    font-family: 'Inter', sans-serif;
+}
+
+.g-serif {
+    font-family: 'EB Garamond', serif;
+    font-weight: 600;
+}
+
+.g-wrap {
+    width: min(1120px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.ac-header {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    background: #fff;
+    border-bottom: 1px solid #edf0ed;
+}
+
+.ac-header .container {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1440px;
+    padding: 0 38px;
+    margin: auto;
+}
+
+.ac-header .logo {
+    color: var(--guest-green);
+    font-family: 'EB Garamond', serif;
+    font-size: 30px;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: -1.3px;
+}
+
+.ac-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 34px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.ac-nav a {
+    color: #555e58;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.ac-nav a:hover {
+    color: var(--guest-green);
+}
+
+.ac-right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.ac-right > a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    color: #35463d;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.ac-right > a:hover {
+    color: #b68b4d;
+}
+
+.ac-right .vr {
+    width: 1px;
+    height: 27px;
+    background: #e8ebe8;
+}
+
+.ac-right .ac-user {
+    gap: 8px;
+    font-size: 13px;
+}
+
+.ac-header .badge {
+    position: absolute;
+    top: -8px;
+    right: -9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+    background: #d85d45;
+    color: white;
+    border-radius: 50px;
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   HERO SECTION
+========================================================= */
+
+.g-hero {
+    position: relative;
+    overflow: hidden;
+    background: var(--guest-green);
+    color: white;
+    padding: 78px 0 72px;
+}
+
+.g-hero::before,
+.g-hero::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    border: 1px solid rgba(231, 211, 163, .10);
+    border-radius: 50%;
+}
+
+.g-hero::before {
+    width: 340px;
+    height: 340px;
+    right: -165px;
+    top: -220px;
+}
+
+.g-hero::after {
+    width: 250px;
+    height: 250px;
+    left: -200px;
+    bottom: -190px;
+}
+
+.g-hero-grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1.35fr .85fr;
+    align-items: center;
+    gap: 90px;
+}
+
+.g-hero-copy {
+    max-width: 620px;
+}
+
+.g-eyebrow {
+    margin: 0 0 20px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.g-gold {
+    color: var(--guest-gold);
+}
+
+.g-green {
+    color: #527263;
+}
+
+.g-hero h1 {
+    max-width: 610px;
+    margin: 0 0 20px;
+    color: #fff;
+    font-size: clamp(38px, 4.2vw, 54px);
+    line-height: .99;
+    letter-spacing: -.8px;
+    font-weight: 500;
+}
+
+.g-lead {
+    max-width: 560px;
+    margin: 0;
+    color: rgba(255,255,255,.68);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.g-hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 27px;
+}
+
+
+/* BUTTONS */
+
+.g-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    min-height: 46px;
+    padding: 0 22px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all .25s ease;
+}
+
+.g-btn-gold {
+    background: var(--guest-gold);
+    color: #26382e;
+    box-shadow: 0 5px 14px rgba(0,0,0,.08);
+}
+
+.g-btn-gold:hover {
+    background: var(--guest-gold-light);
+    color: #26382e;
+    transform: translateY(-2px);
+}
+
+.g-btn-ghost {
+    border-color: rgba(255,255,255,.16);
+    background: transparent;
+    color: white;
+}
+
+.g-btn-ghost:hover {
+    border-color: var(--guest-gold);
+    color: var(--guest-gold);
+}
+
+
+/* =========================================================
+   GUEST CARD
+========================================================= */
+
+.g-guest-card {
+    width: 100%;
+    max-width: 365px;
+    box-sizing: border-box;
+    padding: 24px;
+    border: 1px solid rgba(255,255,255,.09);
+    border-radius: 12px;
+    background: rgba(255,255,255,.105);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 12px 35px rgba(0,0,0,.08);
+}
+
+.g-avatar {
+    display: flex;
+    width: 39px;
+    height: 39px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    border-radius: 50%;
+    background: var(--guest-gold);
+    color: var(--guest-green);
+}
+
+.g-guest-card h2 {
+    margin: 0 0 5px;
+    color: white;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.g-card-description {
+    margin: 0;
+    color: rgba(255,255,255,.55);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.g-card-divider {
+    height: 1px;
+    margin: 19px 0;
+    background: rgba(255,255,255,.12);
+}
+
+.g-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.g-benefits li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: rgba(255,255,255,.84);
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.g-check {
+    display: flex;
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(255,255,255,.12);
+    color: var(--guest-gold);
+}
+
+
+/* =========================================================
+   CONTENT AREA
+========================================================= */
+
+.g-content {
+    padding: 52px 24px 56px;
+    background: var(--guest-bg);
+}
+
+.g-content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    width: min(970px, 100%);
+    margin: 0 auto;
+}
+
+.g-panel {
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 27px 28px;
+    border: 1px solid var(--guest-border);
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 2px 5px rgba(27, 52, 40, .035);
+}
+
+.g-panel-title {
+    margin: 17px 0 5px;
+    color: var(--guest-text);
+    font-size: 25px;
+    line-height: 1.15;
+}
+
+.g-panel-description {
+    margin: 0 0 23px;
+    color: #89918c;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.g-icon-circle,
+.g-feature-icon {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    color: #496c5d;
+    background: #eaf2ed;
+    border-radius: 50%;
+}
+
+.g-icon-circle {
+    width: 37px;
+    height: 37px;
+}
+
+
+/* =========================================================
+   TRACKING FORM
+========================================================= */
+
+.g-field {
+    margin-bottom: 16px;
+}
+
+.g-field label {
+    display: block;
+    margin-bottom: 8px;
+    color: #35443c;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.g-field input {
+    display: block;
+    width: 100%;
+    height: 43px;
+    box-sizing: border-box;
+    padding: 0 13px;
+    border: 1px solid #e7eae7;
+    border-radius: 6px;
+    outline: none;
+    background: white;
+    color: #35443c;
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    transition: border-color .2s, box-shadow .2s;
+}
+
+.g-field input::placeholder {
+    color: #a1a9a4;
+}
+
+.g-field input:focus {
+    border-color: #769585;
+    box-shadow: 0 0 0 3px rgba(48, 94, 72, .08);
+}
+
+.g-error {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 8px 0 0;
+    color: #c04c43;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.g-field.has-err input {
+    border-color: #d97970;
+}
+
+.g-btn-primary {
+    background: var(--guest-green);
+    color: white;
+}
+
+.g-btn-primary:hover {
+    background: var(--guest-green-dark);
+    color: white;
+    transform: translateY(-1px);
+}
+
+.g-track-button {
+    width: 100%;
+    min-height: 45px;
+    justify-content: center;
+    margin-top: 1px;
+}
+
+
+/* =========================================================
+   ACCOUNT BENEFITS
+========================================================= */
+
+.g-account-panel > .g-eyebrow {
+    margin: 0 0 14px;
+}
+
+.g-account-heading {
+    max-width: 350px;
+    margin: 0 0 20px;
+    font-size: 25px;
+    line-height: 1.1;
+}
+
+.g-account-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.g-account-benefits li {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.g-feature-icon {
+    width: 28px;
+    height: 28px;
+    margin-top: 1px;
+    background: transparent;
+}
+
+.g-account-benefits h3 {
+    margin: 0 0 4px;
+    color: var(--guest-text);
+    font-size: 16px;
+    line-height: 1.15;
+}
+
+.g-account-benefits p {
+    max-width: 310px;
+    margin: 0;
+    color: #89918c;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+.g-create-account {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 23px;
+    color: #354b3e;
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: gap .2s ease;
+}
+
+.g-create-account:hover {
+    gap: 14px;
+    color: #9d7944;
+}
+
+
+/* =========================================================
+   HELP SECTION
+========================================================= */
+
+.g-help {
+    padding: 27px 0;
+    background: white;
+    border-top: 1px solid #edf0ed;
+}
+
+.g-help-inner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.g-help-icon {
+    display: flex;
+    flex: 0 0 auto;
+    width: 37px;
+    height: 37px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #f4e8d0;
+    color: #466354;
+}
+
+.g-help-text {
+    flex: 1;
+}
+
+.g-help-text h3 {
+    margin: 0 0 4px;
+    color: #35443b;
+    font-size: 17px;
+}
+
+.g-help-text p {
+    margin: 0;
+    color: #969e99;
+    font-size: 10px;
+}
+
+.g-help-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 39px;
+    padding: 0 18px;
+    border: 1px solid #e4e8e4;
+    border-radius: 7px;
+    color: #45544b;
+    font-size: 12px;
+    text-decoration: none;
+    transition: all .2s ease;
+}
+
+.g-help-button:hover {
+    border-color: var(--guest-green);
+    background: var(--guest-green);
+    color: white;
+}
+
+
+/* =========================================================
+   INFO MESSAGE
+========================================================= */
+
+.g-info {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 17px;
+    padding: 11px 13px;
+    border: 1px solid rgba(233,189,112,.35);
+    border-radius: 7px;
+    background: rgba(233,189,112,.10);
+    color: #f2d59d;
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   RESPONSIVE TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .ac-header .container {
+        padding: 0 22px;
+        gap: 18px;
+    }
+
+    .ac-nav {
+        gap: 18px;
+    }
+
+    .g-hero {
+        padding: 62px 0;
+    }
+
+    .g-hero-grid {
+        grid-template-columns: 1.1fr .9fr;
+        gap: 35px;
+    }
+
+    .g-hero h1 {
+        font-size: 43px;
+    }
+
+    .g-content-grid {
+        max-width: 760px;
+    }
+
+    .g-panel {
+        padding: 24px 21px;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .ac-header .container {
+        min-height: 65px;
+        padding: 0 17px;
+        flex-wrap: wrap;
+    }
+
+    .ac-header .logo {
+        font-size: 27px;
+    }
+
+    .ac-nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 24px;
+        padding: 0 0 13px;
+        margin: 0;
+    }
+
+    .ac-nav a {
+        font-size: 11px;
+    }
+
+    .ac-right {
+        gap: 14px;
+    }
+
+    .ac-right > a svg {
+        width: 19px;
+        height: 19px;
+    }
+
+    .ac-right .ac-user {
+        font-size: 11px;
+    }
+
+    .ac-right .vr {
+        height: 22px;
+    }
+
+    .g-wrap {
+        width: calc(100% - 38px);
+    }
+
+    .g-hero {
+        padding: 48px 0 43px;
+    }
+
+    .g-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 33px;
+    }
+
+    .g-hero h1 {
+        max-width: 470px;
+        font-size: 43px;
+        line-height: 1;
+    }
+
+    .g-lead {
+        font-size: 12px;
+    }
+
+    .g-guest-card {
+        max-width: none;
+    }
+
+    .g-content {
+        padding: 30px 17px 38px;
+    }
+
+    .g-content-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .g-panel {
+        padding: 24px 21px;
+    }
+
+    .g-panel-title {
+        font-size: 24px;
+    }
+
+    .g-help {
+        padding: 23px 0;
+    }
+
+    .g-help-inner {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .g-help-text {
+        flex: 1 1 calc(100% - 55px);
+    }
+
+    .g-help-text h3 {
+        font-size: 16px;
+    }
+
+    .g-help-button {
+        width: 100%;
+        margin-top: 4px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .ac-nav {
+        gap: 15px;
+    }
+
+    .ac-nav a {
+        font-size: 10px;
+    }
+
+    .g-hero h1 {
+        font-size: 36px;
+    }
+
+    .g-hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .g-hero-actions .g-btn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .g-panel {
+        padding: 21px 17px;
+    }
+
+}
